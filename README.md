@@ -35,4 +35,4 @@ Enter your guess:
 
 ## 👨‍💻 Author
 
-**Shaik Irfan**
+**Shaik Khadarvalli**
